@@ -1,0 +1,2 @@
+# stp
+stop the parlays
